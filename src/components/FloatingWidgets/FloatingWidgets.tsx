@@ -41,7 +41,7 @@ export default function FloatingWidgets() {
       {/* Left-floating Emergency Dial Widget */}
       <div className={`${styles.widgetContainer} ${styles.leftWidgets}`} aria-label="Emergency actions">
         <a
-          href="tel:+18005550199"
+          href="tel:+914423456789"
           className={`${styles.floatBtn} ${styles.emergencyBtn}`}
           onClick={handleEmergencyCall}
           aria-label="Call 24/7 Dental Emergency Line"
@@ -69,7 +69,7 @@ export default function FloatingWidgets() {
 
         {/* WhatsApp Widget */}
         <a
-          href="https://wa.me/18005550199?text=Hello%20SmileCare%20Dental%20Clinic%2C%20I%20would%20like%20to%20ask%20a%20question%20about%20treatments."
+          href="https://wa.me/914423456789?text=Hello%20SmileCare%20Dental%20Clinic%2C%20I%20would%20like%20to%20ask%20a%20question%20about%20treatments."
           target="_blank"
           rel="noopener noreferrer"
           onClick={handleWhatsAppChat}

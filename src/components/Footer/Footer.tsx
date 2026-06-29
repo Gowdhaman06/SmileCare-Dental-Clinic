@@ -74,11 +74,11 @@ export default function Footer() {
           <ul className={styles.contactList}>
             <li className={styles.contactItem}>
               <FaMapMarkerAlt className={styles.contactIcon} aria-hidden="true" />
-              <span>100 Dental Care Circle, Suite A, Beverly Hills, CA 90210</span>
+              <span>42 Anna Salai, T. Nagar, Chennai, Tamil Nadu 600017</span>
             </li>
             <li className={styles.contactItem}>
               <FaPhoneAlt className={styles.contactIcon} aria-hidden="true" />
-              <a href="tel:+18005550199">+1 (800) 555-0199</a>
+              <a href="tel:+914423456789">+91 44 2345 6789</a>
             </li>
             <li className={styles.contactItem}>
               <FaEnvelope className={styles.contactIcon} aria-hidden="true" />

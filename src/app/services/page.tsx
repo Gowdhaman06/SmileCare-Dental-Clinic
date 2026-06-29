@@ -143,7 +143,7 @@ export default function ServicesPage() {
             SmileCare provides 24/7 emergency appointments for acute dental pain, knocked-out teeth, dental abscesses, and broken restorations.
           </p>
           <a
-            href="tel:+18005550199"
+            href="tel:+914423456789"
             style={{
               display: 'inline-block',
               marginTop: '2rem',

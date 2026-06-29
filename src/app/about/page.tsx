@@ -110,7 +110,7 @@ export default function AboutPage() {
                 Founded in 2012, SmileCare Dental Clinic started with a single doctor and a clear vision: to establish a dental clinic where patient comfort and leading clinical tech converge. We believed that dental visits shouldn&apos;t be stressful, and that restorations should look indistinguishable from natural teeth.
               </p>
               <p style={{ color: 'var(--text-muted)', lineHeight: 1.7 }}>
-                Today, our practice houses multiple board-certified specialists covering cosmetic orthodontics, endodontics, implants, and pediatric care. Over the past 14 years, we have proud to have served more than 15,000 satisfied patients in Beverly Hills and surrounding communities.
+                Today, our practice houses multiple board-certified specialists covering cosmetic orthodontics, endodontics, implants, and pediatric care. Over the past 14 years, we have proud to have served more than 15,000 satisfied patients in Chennai and surrounding communities.
               </p>
             </div>
           </div>

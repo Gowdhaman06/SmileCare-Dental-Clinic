@@ -281,7 +281,7 @@ export default function AppointmentPage() {
                 <label htmlFor="phone" style={labelStyle}>Phone Number *</label>
                 <div style={fieldWrapStyle}>
                   <FaPhone style={iconStyle} aria-hidden="true" />
-                  <input id="phone" type="tel" style={inputStyle} placeholder="+1 (800) 555-0199" aria-required="true" aria-invalid={!!errors.phone} aria-describedby={errors.phone ? 'err-phone' : undefined} {...register('phone')} />
+                  <input id="phone" type="tel" style={inputStyle} placeholder="+91 44 2345 6789" aria-required="true" aria-invalid={!!errors.phone} aria-describedby={errors.phone ? 'err-phone' : undefined} {...register('phone')} />
                 </div>
                 {errors.phone && <p id="err-phone" role="alert" style={errorStyle}>{errors.phone.message}</p>}
               </div>
@@ -412,8 +412,8 @@ export default function AppointmentPage() {
           {/* Clinic info sidebar */}
           <div style={{ marginTop: '3rem', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '1.5rem' }}>
             {[
-              { icon: '📞', title: 'Phone', detail: '+1 (800) 555-0199', hint: 'Call us Mon–Sat 9 AM to 5 PM' },
-              { icon: '📍', title: 'Address', detail: '100 Dental Care Circle, Beverly Hills, CA 90210', hint: 'Free parking available' },
+              { icon: '📞', title: 'Phone', detail: '+91 44 2345 6789', hint: 'Call us Mon–Sat 9 AM to 5 PM' },
+              { icon: '📍', title: 'Address', detail: '42 Anna Salai, T. Nagar, Chennai, Tamil Nadu 600017', hint: 'Free parking available' },
               { icon: '⏰', title: 'Emergency', detail: '24/7 Emergency Line', hint: 'Same-day emergency slots available' },
             ].map(({ icon, title, detail, hint }) => (
               <div key={title} style={{ background: 'var(--background-alt)', borderRadius: 'var(--border-radius)', padding: '1.5rem', border: '1px solid var(--border)', display: 'flex', gap: '1rem', alignItems: 'flex-start' }}>

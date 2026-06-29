@@ -40,7 +40,7 @@ export default function Home() {
             </div>
           </div>
           <a
-            href="tel:+18005550199"
+            href="tel:+914423456789"
             style={{
               background: 'var(--danger)',
               color: 'white',
@@ -307,11 +307,11 @@ export default function Home() {
                 </h2>
               </div>
               <p style={{ color: 'var(--text-muted)', lineHeight: 1.6 }}>
-                We are conveniently located in Beverly Hills, CA, with dedicated garage parking available for patients. Our clinic is fully wheelchair-accessible.
+                We are conveniently located in Chennai, Tamil Nadu, with dedicated garage parking available for patients. Our clinic is fully wheelchair-accessible.
               </p>
               <div>
                 <h4 style={{ color: 'var(--secondary)', fontSize: '1rem', fontWeight: 700, marginBottom: '0.25rem' }}>Clinic Address</h4>
-                <p>100 Dental Care Circle, Suite A, Beverly Hills, CA 90210</p>
+                <p>42 Anna Salai, T. Nagar, Chennai, Tamil Nadu 600017</p>
               </div>
               <div>
                 <h4 style={{ color: 'var(--secondary)', fontSize: '1rem', fontWeight: 700, marginBottom: '0.25rem' }}>Transit Access</h4>

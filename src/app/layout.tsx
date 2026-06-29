@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     template: "%s | SmileCare Dental Clinic",
   },
   description:
-    "SmileCare Dental Clinic offers premium dental care in Beverly Hills. Specialties include cosmetic smile makeovers, dental implants, teeth whitening, orthodontics, and 24/7 emergencies.",
+    "SmileCare Dental Clinic offers premium dental care in Chennai, Tamil Nadu. Specialties include cosmetic smile makeovers, dental implants, teeth whitening, orthodontics, and 24/7 emergencies.",
   metadataBase: new URL("https://smilecare-clinic.example.com"),
   alternates: {
     canonical: "/",
@@ -86,20 +86,20 @@ export default function RootLayout({
     "image": "https://images.unsplash.com/photo-1579684389782-64d84b5e905d?auto=format&fit=crop&w=800&q=80",
     "@id": "https://smilecare-clinic.example.com",
     "url": "https://smilecare-clinic.example.com",
-    "telephone": "+18005550199",
-    "priceRange": "$$",
+    "telephone": "+914423456789",
+    "priceRange": "₹₹",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "100 Dental Care Circle, Suite A",
-      "addressLocality": "Beverly Hills",
-      "addressRegion": "CA",
-      "postalCode": "90210",
-      "addressCountry": "US",
+      "streetAddress": "42 Anna Salai, T. Nagar",
+      "addressLocality": "Chennai",
+      "addressRegion": "Tamil Nadu",
+      "postalCode": "600017",
+      "addressCountry": "IN",
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": 34.07362,
-      "longitude": -118.400356,
+      "latitude": 13.0404,
+      "longitude": 80.2298,
     },
     "openingHoursSpecification": [
       {

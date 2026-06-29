@@ -81,14 +81,14 @@ export default function ContactPage() {
               {
                 icon: <FaMapMarkerAlt />,
                 title: 'Our Location',
-                lines: ['100 Dental Care Circle, Suite A', 'Beverly Hills, CA 90210'],
-                link: { href: 'https://maps.google.com/?q=Beverly+Hills+CA+90210', label: 'Get Directions' },
+                lines: ['42 Anna Salai, T. Nagar', 'Chennai, Tamil Nadu 600017'],
+                link: { href: 'https://maps.google.com/?q=T.+Nagar+Chennai+Tamil+Nadu+600017', label: 'Get Directions' },
               },
               {
                 icon: <FaPhoneAlt />,
                 title: 'Call Us',
-                lines: ['+1 (800) 555-0199', 'Emergency: Available 24/7'],
-                link: { href: 'tel:+18005550199', label: 'Call Now' },
+                lines: ['+91 44 2345 6789', 'Emergency: Available 24/7'],
+                link: { href: 'tel:+914423456789', label: 'Call Now' },
               },
               {
                 icon: <FaEnvelope />,
@@ -154,7 +154,7 @@ export default function ContactPage() {
                   { href: 'https://facebook.com', icon: <FaFacebookF />, label: 'Facebook' },
                   { href: 'https://instagram.com', icon: <FaInstagram />, label: 'Instagram' },
                   { href: 'https://twitter.com', icon: <FaTwitter />, label: 'Twitter' },
-                  { href: 'https://wa.me/18005550199', icon: <FaWhatsapp />, label: 'WhatsApp' },
+                  { href: 'https://wa.me/914423456789', icon: <FaWhatsapp />, label: 'WhatsApp' },
                 ].map(({ href, icon, label }) => (
                   <a key={label} href={href} target="_blank" rel="noopener noreferrer" aria-label={`Visit our ${label} page`}
                     style={{ width: '44px', height: '44px', borderRadius: '50%', background: 'var(--primary-light)', color: 'var(--primary)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.1rem', transition: 'all 0.2s ease' }}>
@@ -192,7 +192,7 @@ export default function ContactPage() {
                       </div>
                       <div>
                         <label htmlFor="contact-phone" style={labelStyle}>Phone Number (Optional)</label>
-                        <input id="contact-phone" type="tel" style={inputStyle} placeholder="+1 (800) 555-0199" {...register('phone')} />
+                        <input id="contact-phone" type="tel" style={inputStyle} placeholder="+91 44 2345 6789" {...register('phone')} />
                       </div>
                       <div>
                         <label htmlFor="contact-subject" style={labelStyle}>Subject *</label>
@@ -225,7 +225,7 @@ export default function ContactPage() {
                   <p style={{ color: 'white', fontWeight: 700, fontSize: '1.05rem' }}>Dental Emergency?</p>
                   <p style={{ color: '#CBD5E1', fontSize: '0.85rem' }}>Don&apos;t wait — call us immediately for same-day care.</p>
                 </div>
-                <a href="tel:+18005550199" style={{ background: 'var(--danger)', color: 'white', padding: '0.75rem 1.5rem', borderRadius: 'var(--border-radius-sm)', fontWeight: 700, whiteSpace: 'nowrap' as const, fontSize: '0.95rem' }}>
+                <a href="tel:+914423456789" style={{ background: 'var(--danger)', color: 'white', padding: '0.75rem 1.5rem', borderRadius: 'var(--border-radius-sm)', fontWeight: 700, whiteSpace: 'nowrap' as const, fontSize: '0.95rem' }}>
                   Call Now
                 </a>
               </div>

@@ -18,13 +18,13 @@ export default function Hero() {
             <span className={styles.titleHighlight}>Dental Care</span> For Your Family
           </h1>
           <p className={styles.description}>
-            We combine world-class dental expertise, advanced diagnostic technologies, and a calm, luxurious clinic environment to deliver the highest standard of oral care in Beverly Hills. Your smile is in expert hands.
+            We combine world-class dental expertise, advanced diagnostic technologies, and a calm, luxurious clinic environment to deliver the highest standard of oral care in Chennai, Tamil Nadu. Your smile is in expert hands.
           </p>
           <div className={styles.actions}>
             <Link href="/appointment" className={styles.primaryBtn} aria-label="Book an appointment online">
               <FaCalendarAlt style={{ marginRight: '8px' }} /> Book Appointment
             </Link>
-            <a href="tel:+18005550199" className={styles.secondaryBtn} aria-label="Call emergency clinic line">
+            <a href="tel:+914423456789" className={styles.secondaryBtn} aria-label="Call emergency clinic line">
               <FaPhoneAlt style={{ marginRight: '8px' }} /> Call Emergency
             </a>
           </div>
